@@ -26,9 +26,13 @@ watch(
             <component :is="Component" :key="currentRoute.fullPath" />
           </Transition>
         </RouterView>
-      </section>
 
-      <RightRail />
+        <RightRail />
+
+        <footer class="site-footer">
+          <p>&copy; 2026 Karang Taruna RW 12. Dibuat dengan <span style="color: var(--accent)">&hearts;</span> oleh <a href="/tentang">Tim Karta 12</a></p>
+        </footer>
+      </section>
     </main>
   </div>
 </template>
